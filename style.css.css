@@ -1,0 +1,49 @@
+:root {
+    --primary: #1a1a1a;
+    --accent: #ff4757;
+    --success: #2ed573;
+}
+
+body { font-family: 'Inter', sans-serif; margin: 0; background-color: #f8f9fa; }
+
+nav {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1rem 5%; background: var(--primary); color: white;
+    position: sticky; top: 0; z-index: 1000;
+}
+
+.hero {
+    text-align: center; padding: 60px 20px;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('hero-bg.jpg');
+    background-size: cover; color: white;
+}
+
+.container {
+    display: grid; padding: 40px 5%;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.jersey-card {
+    background: white; border-radius: 12px; overflow: hidden;
+    transition: transform 0.3s ease; box-shadow: 0 10px 15px rgba(0,0,0,0.05);
+}
+
+.jersey-card:hover { transform: translateY(-10px); }
+
+.jersey-card img { width: 100%; height: 300px; object-fit: cover; }
+
+.card-details { padding: 20px; }
+
+.price-tag { font-size: 1.4rem; font-weight: bold; color: var(--accent); }
+
+.size-pill {
+    display: inline-block; padding: 4px 12px; background: #eee;
+    margin: 4px; border-radius: 20px; font-size: 0.8rem;
+}
+
+.buy-btn {
+    display: block; width: 100%; padding: 12px; margin-top: 15px;
+    background: var(--success); color: white; border: none;
+    border-radius: 8px; font-weight: bold; cursor: pointer;
+}
